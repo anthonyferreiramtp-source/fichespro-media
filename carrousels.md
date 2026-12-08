@@ -1,0 +1,4 @@
+# Carrousels déjà créés
+- 9fiches — 9 fiches que tout resto et hôtel devrait avoir (programmé 12/12/2026)
+- checklist — Avant le service : 6 vérifs (programmé 16/12/2026)
+- seminaire — Séminaire : 5 infos que la cuisine doit avoir la veille (programmé 19/12/2026)

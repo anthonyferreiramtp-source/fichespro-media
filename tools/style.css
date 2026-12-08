@@ -1,0 +1,26 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:'Poppins',sans-serif;background:#13233a;color:#f6efe2;overflow:hidden;position:relative}
+.wrap{position:absolute;inset:0;padding:90px 84px;display:flex;flex-direction:column}
+.brand{font-weight:700;font-size:30px;letter-spacing:1px;color:#e9b55c}
+.brand span{color:#f6efe2;font-weight:400}
+.num{position:absolute;top:90px;right:84px;font-size:28px;color:#8fa0b8}
+.tag{display:inline-block;background:#e9b55c;color:#13233a;font-weight:700;font-size:28px;padding:10px 26px;border-radius:40px;margin-top:70px;align-self:flex-start;text-transform:uppercase;letter-spacing:2px}
+h1{font-size:84px;line-height:1.05;font-weight:800;margin-top:34px}
+p.sub{font-size:38px;line-height:1.35;color:#cfd6e2;margin-top:28px;max-width:880px}
+.sheet{margin-top:auto;background:#fbf7ef;border-radius:22px;padding:38px 40px;color:#13233a;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(-2deg)}
+.sheet .t{font-weight:700;font-size:30px;border-bottom:3px solid #13233a;padding-bottom:14px;display:flex;justify-content:space-between}
+.sheet .t i{font-style:normal;font-weight:400;font-size:22px;color:#8a7a5c;border:2px dashed #c9b98f;padding:2px 14px;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:24px}
+th{text-align:left;padding:12px 10px;background:#13233a;color:#fbf7ef;font-weight:600}
+td{height:52px;border-bottom:2px solid #e3dccb}
+.foot{position:absolute;bottom:40px;left:84px;right:84px;display:flex;justify-content:space-between;font-size:26px;color:#8fa0b8}
+.big{font-size:104px;line-height:1.02;font-weight:800;margin-top:auto}
+.big em{font-style:normal;color:#e9b55c}
+.pills{display:flex;flex-wrap:wrap;gap:16px;margin-top:50px}
+.pills b{font-weight:600;font-size:30px;border:2px solid #e9b55c;color:#f6efe2;padding:12px 26px;border-radius:40px}
+.cta{margin-top:auto;background:#e9b55c;color:#13233a;border-radius:28px;padding:50px 54px}
+.cta .u{font-size:58px;font-weight:800}
+.cta .l{font-size:34px;margin-top:10px}
+.swipe{font-size:34px;color:#e9b55c;margin-top:50px;font-weight:600}
+.dots{position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#e9b55c33,transparent 70%)}
