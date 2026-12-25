@@ -5,3 +5,4 @@
 - temperatures — 5 erreurs qui faussent ton relevé de températures (programmé 23/12/2026)
 - chambre — Ce que tes clients remarquent en entrant en chambre (programmé 26/12/2026)
 - nettoyage — 6 erreurs qui rendent ton plan de nettoyage inutile (programmé 30/12/2026)
+- planning — 5 erreurs qui plombent ton planning d'équipe (programmé 02/01/2027)
